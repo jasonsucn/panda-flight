@@ -1,0 +1,1 @@
+const gl = document.createElement('canvas').getContext('webgl2');const ext=gl&&gl.getExtension('WEBGL_debug_renderer_info');document.getElementById('report').value=[innerWidth,innerHeight,devicePixelRatio,gl&&gl.getParameter(gl.VERSION),ext&&gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)].join(' • ');
